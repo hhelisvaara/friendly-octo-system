@@ -9,3 +9,9 @@ Run the sample program with:
 ```bash
 python hello.py
 ```
+
+Current output:
+
+```text
+Hello, user!
+```
